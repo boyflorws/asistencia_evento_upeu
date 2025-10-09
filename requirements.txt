@@ -1,0 +1,5 @@
+Django==5.2.*
+django-import-export[xlsx]>=4.1.1
+tablib[xlsx]>=3.7
+mysqlclient>=2.2
+python-dotenv>=1.0
